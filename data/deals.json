@@ -1,29 +1,72 @@
 {
-  "generated_at": "2026-12-07T10:23:04.871072+00:00",
-  "count": 86,
+  "generated_at": "2026-12-08T00:01:48.059440+00:00",
+  "count": 84,
   "deals": [
     {
-      "id": "43c224d01b37bd6f",
-      "title": "[쿠팡] 한정특가 최대 14brix 초고당도 제주 감귤 5kg (8,800원/무배)",
+      "id": "75ad7d20702d7b08",
+      "title": "[토스] 다몽 제주 산지직송 노지감귤 대과 10kg (10,900원/무료배송)",
       "source": "딜바다",
-      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573207&page=1",
-      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573207&page=1",
-      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=89c680f4404199743d03a2b76d2ea463",
+      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573216&page=1",
+      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573216&page=1",
+      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=a1fcf96f4db9cb3657562186bd77cd3a",
       "purchase_domain": "nid.naver.com",
-      "shop": "쿠팡",
+      "shop": "토스",
       "category": "생필품",
-      "price_text": "8,800원",
-      "price_value": 8800,
+      "price_text": "10,900원",
+      "price_value": 10900,
       "comments": 1375,
       "likes": 0,
       "views": 0,
       "flags": [
         "무료배송",
+        "인기"
+      ],
+      "created_at": "2026-12-08T00:00:34.212868+00:00",
+      "score": 72
+    },
+    {
+      "id": "0dfac198046195a4",
+      "title": "[네이버] 팝핑 비타민C 20포 (3,480원/네멤무료)",
+      "source": "딜바다",
+      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573215&page=1",
+      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573215&page=1",
+      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=4d2fd8e88a1bc0008d8a737384919f02",
+      "purchase_domain": "nid.naver.com",
+      "shop": "네이버",
+      "category": "생필품",
+      "price_text": "3,480원",
+      "price_value": 3480,
+      "comments": 1375,
+      "likes": 0,
+      "views": 0,
+      "flags": [
         "인기",
         "만원 이하"
       ],
-      "created_at": "2026-12-07T10:21:38.058050+00:00",
-      "score": 76
+      "created_at": "2026-12-08T00:00:34.213245+00:00",
+      "score": 71
+    },
+    {
+      "id": "0a02d5315c4a1ef7",
+      "title": "[쿠팡] 수제 두부과자 80g 10팩 (9890원/무배배송)",
+      "source": "딜바다",
+      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573220&page=1",
+      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573220&page=1",
+      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=18a603cfe2303bccf223bfac52cbf4ae",
+      "purchase_domain": "nid.naver.com",
+      "shop": "쿠팡",
+      "category": "식품·간식",
+      "price_text": "9,890원",
+      "price_value": 9890,
+      "comments": 1375,
+      "likes": 0,
+      "views": 0,
+      "flags": [
+        "무료배송",
+        "만원 이하"
+      ],
+      "created_at": "2026-12-08T00:00:34.211270+00:00",
+      "score": 68
     },
     {
       "id": "3a2c1393001f61cd",
@@ -31,7 +74,7 @@
       "source": "딜바다",
       "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573213&page=1",
       "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573213&page=1",
-      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=0a42812adfd1c27a933872202d0d3f98",
+      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=3089092a81391c31fe5ebc2fca666873",
       "purchase_domain": "nid.naver.com",
       "shop": "",
       "category": "생필품",
@@ -44,7 +87,7 @@
         "무료배송",
         "만원 이하"
       ],
-      "created_at": "2026-12-07T10:21:38.055953+00:00",
+      "created_at": "2026-12-08T00:00:34.214038+00:00",
       "score": 68
     },
     {
@@ -53,7 +96,7 @@
       "source": "딜바다",
       "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=5976&page=1",
       "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=5976&page=1",
-      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=a46cabe53182403eb9f6879eeaf4ab11",
+      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=0f860530983e8d438fc2b06dbdd78134",
       "purchase_domain": "nid.naver.com",
       "shop": "",
       "category": "생필품",
@@ -65,7 +108,70 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:21:38.055140+00:00",
+      "created_at": "2026-12-08T00:00:34.210440+00:00",
+      "score": 67
+    },
+    {
+      "id": "030903d556cb304d",
+      "title": "[지마켓] 오뚜기 얼큰북엇국라면 3팩+북엇국라면 1팩 총16개입 (13,730원/무료)",
+      "source": "딜바다",
+      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573219&page=1",
+      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573219&page=1",
+      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=018bb8a0e9f229376d7f647761d1e279",
+      "purchase_domain": "nid.naver.com",
+      "shop": "지마켓",
+      "category": "식품·간식",
+      "price_text": "13,730원",
+      "price_value": 13730,
+      "comments": 1375,
+      "likes": 0,
+      "views": 0,
+      "flags": [
+        "인기"
+      ],
+      "created_at": "2026-12-08T00:00:34.211667+00:00",
+      "score": 67
+    },
+    {
+      "id": "5a189846f0208d6d",
+      "title": "[남도장터] 원목 표고버섯 슬라이스 500g (15,000원/무료)",
+      "source": "딜바다",
+      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573218&page=1",
+      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573218&page=1",
+      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=05093b708ec85724ebd84893e7da01d1",
+      "purchase_domain": "nid.naver.com",
+      "shop": "남도장터",
+      "category": "생필품",
+      "price_text": "15,000원",
+      "price_value": 15000,
+      "comments": 1375,
+      "likes": 0,
+      "views": 0,
+      "flags": [
+        "인기"
+      ],
+      "created_at": "2026-12-08T00:00:34.212071+00:00",
+      "score": 67
+    },
+    {
+      "id": "53848ef24670af6c",
+      "title": "[아이허브] 리추얼 에센셜 포 여성 종합비타민 18+ 민트 베지 캡슐 60정 (36,296원/4만이상무료)",
+      "source": "딜바다",
+      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573217&page=1",
+      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573217&page=1",
+      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=4413785d5547d3e0214625ea6d7ff1ad",
+      "purchase_domain": "nid.naver.com",
+      "shop": "아이허브",
+      "category": "생필품",
+      "price_text": "40,000원",
+      "price_value": 40000,
+      "comments": 1375,
+      "likes": 0,
+      "views": 0,
+      "flags": [
+        "인기"
+      ],
+      "created_at": "2026-12-08T00:00:34.212460+00:00",
       "score": 67
     },
     {
@@ -74,7 +180,7 @@
       "source": "딜바다",
       "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573214&page=1",
       "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573214&page=1",
-      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=0ff4e05bc1ebd4f5f206b6c323e743c1",
+      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=4d7d17550489260bc86524f02eaf8be2",
       "purchase_domain": "nid.naver.com",
       "shop": "네이버",
       "category": "생필품",
@@ -86,7 +192,7 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:21:38.055546+00:00",
+      "created_at": "2026-12-08T00:00:34.213657+00:00",
       "score": 67
     },
     {
@@ -95,7 +201,7 @@
       "source": "딜바다",
       "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573211&page=1",
       "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573211&page=1",
-      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=34bfb5093885dc48b31af49d62f34e8f",
+      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=d373c96093351d5795f71751980aa5fb",
       "purchase_domain": "nid.naver.com",
       "shop": "카카오",
       "category": "식품·간식",
@@ -107,7 +213,7 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:21:38.056755+00:00",
+      "created_at": "2026-12-08T00:00:34.214828+00:00",
       "score": 67
     },
     {
@@ -116,7 +222,7 @@
       "source": "딜바다",
       "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573209&page=1",
       "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573209&page=1",
-      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=4d430263b0b3c72125cd987277fe3582",
+      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=fd615c31bbfed7b538fe3847dca0f3ab",
       "purchase_domain": "nid.naver.com",
       "shop": "롯데온",
       "category": "생필품",
@@ -128,7 +234,7 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:21:38.057253+00:00",
+      "created_at": "2026-12-08T00:00:34.215319+00:00",
       "score": 67
     },
     {
@@ -137,7 +243,7 @@
       "source": "딜바다",
       "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573208&page=1",
       "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573208&page=1",
-      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=36ea594c9dc3a881eecb0dadc667ac7b",
+      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=0decee45585da9fc46c2421c80a6b4b5",
       "purchase_domain": "nid.naver.com",
       "shop": "gs샵",
       "category": "주방·수납",
@@ -149,113 +255,29 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:21:38.057638+00:00",
+      "created_at": "2026-12-08T00:00:34.215702+00:00",
       "score": 67
     },
     {
-      "id": "7f4bec29f2b66801",
-      "title": "[네이버] 미닉스 음식물처리기 어글리어스 콜라보 키트 (369,000/무료)",
+      "id": "eb3e0cc621d3896d",
+      "title": "[톡딜] 프레시웰 2L 생수 24병 대용량 (11,900원/무배)",
       "source": "딜바다",
-      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573206&page=1",
-      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573206&page=1",
-      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=75bcdad7e7377cd1a90e4059a62f2eec",
+      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573221&page=1",
+      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573221&page=1",
+      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=4e26202d8ff5470fd76223e2fc061520",
       "purchase_domain": "nid.naver.com",
-      "shop": "네이버",
+      "shop": "톡딜",
       "category": "생필품",
-      "price_text": "가격 확인",
-      "price_value": 0,
+      "price_text": "11,900원",
+      "price_value": 11900,
       "comments": 1375,
       "likes": 0,
       "views": 0,
       "flags": [
-        "인기"
+        "무료배송"
       ],
-      "created_at": "2026-12-07T10:21:38.058449+00:00",
-      "score": 67
-    },
-    {
-      "id": "072d6929e2d6faab",
-      "title": "[카카오] 사골뼈 2kg + 모듬뼈 1kg (12,200원/무료)",
-      "source": "딜바다",
-      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573205&page=1",
-      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573205&page=1",
-      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=fe75dc445f84a6e1a07dadf145fed914",
-      "purchase_domain": "nid.naver.com",
-      "shop": "카카오",
-      "category": "생필품",
-      "price_text": "12,200원",
-      "price_value": 12200,
-      "comments": 1375,
-      "likes": 0,
-      "views": 0,
-      "flags": [
-        "인기"
-      ],
-      "created_at": "2026-12-07T10:21:38.058847+00:00",
-      "score": 67
-    },
-    {
-      "id": "767ed55674eb02c4",
-      "title": "[아시아모바일] KT알뜰폰 무제한(91GB+3Mbps) 체감가 \"0원\" / 네이버페이 매월 5천원 + 헤드스파 이용권 + 네이버페이 2만원 + …",
-      "source": "딜바다",
-      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573204&page=1",
-      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573204&page=1",
-      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=e5d841027529f7657cac8a0c773b055c",
-      "purchase_domain": "nid.naver.com",
-      "shop": "네이버",
-      "category": "상품권·포인트",
-      "price_text": "20,000원",
-      "price_value": 20000,
-      "comments": 1375,
-      "likes": 0,
-      "views": 0,
-      "flags": [
-        "인기"
-      ],
-      "created_at": "2026-12-07T10:21:38.059235+00:00",
-      "score": 67
-    },
-    {
-      "id": "6efeb024e214f361",
-      "title": "[쿠팡] 뽀몽이 강아지 루돌프 옷 크리스마스 산타 주머니 포장 (14,900원/무료)",
-      "source": "딜바다",
-      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573203&page=1",
-      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573203&page=1",
-      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=8e9d10ddc2f7bb6f61be3eff1b79cf3b",
-      "purchase_domain": "nid.naver.com",
-      "shop": "쿠팡",
-      "category": "반려동물",
-      "price_text": "14,900원",
-      "price_value": 14900,
-      "comments": 1375,
-      "likes": 0,
-      "views": 0,
-      "flags": [
-        "인기"
-      ],
-      "created_at": "2026-12-07T10:21:38.059617+00:00",
-      "score": 67
-    },
-    {
-      "id": "4623bf084a38554c",
-      "title": "[지마켓] G7 퓨어블랙 커피 400개입 + 220개입증정 (56,610원/무료)",
-      "source": "딜바다",
-      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573201&page=1",
-      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573201&page=1",
-      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=a5eb65d77705a0db293c7e4396994c25",
-      "purchase_domain": "nid.naver.com",
-      "shop": "지마켓",
-      "category": "식품·간식",
-      "price_text": "56,610원",
-      "price_value": 56610,
-      "comments": 1375,
-      "likes": 0,
-      "views": 0,
-      "flags": [
-        "인기"
-      ],
-      "created_at": "2026-12-07T10:21:38.060388+00:00",
-      "score": 67
+      "created_at": "2026-12-08T00:00:34.210894+00:00",
+      "score": 64
     },
     {
       "id": "a379accebce420b6",
@@ -263,7 +285,7 @@
       "source": "딜바다",
       "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573212&page=1",
       "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573212&page=1",
-      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=87632d31245339346c75f0d047a026e9",
+      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=f2ad108921b8fcd9fa4e1cf8fd1505ce",
       "purchase_domain": "nid.naver.com",
       "shop": "CJ온스타일",
       "category": "생필품",
@@ -275,42 +297,21 @@
       "flags": [
         "무료배송"
       ],
-      "created_at": "2026-12-07T10:21:38.056363+00:00",
+      "created_at": "2026-12-08T00:00:34.214433+00:00",
       "score": 64
     },
     {
-      "id": "5f6bb3e152dee6da",
-      "title": "[쿠팡] 메이홉 갈바닉 마사지기 5가지기능 올인원 디바이스 (39,680원/무배)",
-      "source": "딜바다",
-      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573202&page=1",
-      "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573202&page=1",
-      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=91460f098c0f5ae1b69d9b0aecefe425",
-      "purchase_domain": "nid.naver.com",
-      "shop": "쿠팡",
+      "id": "c8cf8a246517c501",
+      "title": "[ashford] 글라이신 에어맨 월드타이머 퓨리스트 쿼츠 시계 GL1067 ($152 / 미국내 무료배송)",
+      "source": "뽐뿌_해외",
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=127001",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=127001",
+      "purchase_url": "https://www.ashford.com/en-kr/products/glycine-gl1067",
+      "purchase_domain": "ashford.com",
+      "shop": "ashford",
       "category": "생필품",
-      "price_text": "39,680원",
-      "price_value": 39680,
-      "comments": 1375,
-      "likes": 0,
-      "views": 0,
-      "flags": [
-        "무료배송"
-      ],
-      "created_at": "2026-12-07T10:21:38.060011+00:00",
-      "score": 64
-    },
-    {
-      "id": "4981be729cc141bc",
-      "title": "[대상웰라이프] 당플랜 노스파이크 240ml 18팩 20% 할인 / 사은품 8봉 (48,900원/무배)",
-      "source": "뽐뿌",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754687",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754687",
-      "purchase_url": "https://www.wellife.co.kr/products/view/G2001004709",
-      "purchase_domain": "wellife.co.kr",
-      "shop": "대상웰라이프",
-      "category": "생필품",
-      "price_text": "48,900원",
-      "price_value": 48900,
+      "price_text": "가격 확인",
+      "price_value": 0,
       "comments": 0,
       "likes": 0,
       "views": 0,
@@ -318,29 +319,7 @@
         "무료배송",
         "인기"
       ],
-      "created_at": "2026-12-07T10:18:53.851028+00:00",
-      "score": 54
-    },
-    {
-      "id": "e972f6ca47e85fc3",
-      "title": "[지마켓] 샤오미 Bear 그래핀 발난로 DNQ-C03J1 (42,710원/무료배송)",
-      "source": "뽐뿌",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754682",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754682",
-      "purchase_url": "https://m.gmarket.co.kr/vi/product/4883800975",
-      "purchase_domain": "m.gmarket.co.kr",
-      "shop": "지마켓",
-      "category": "생필품",
-      "price_text": "42,710원",
-      "price_value": 42710,
-      "comments": 0,
-      "likes": 0,
-      "views": 0,
-      "flags": [
-        "무료배송",
-        "인기"
-      ],
-      "created_at": "2026-12-07T10:18:53.851457+00:00",
+      "created_at": "2026-12-07T23:58:56.524885+00:00",
       "score": 54
     },
     {
@@ -362,21 +341,21 @@
         "무료배송",
         "인기"
       ],
-      "created_at": "2026-12-07T10:20:45.822260+00:00",
+      "created_at": "2026-12-07T23:59:45.954697+00:00",
       "score": 54
     },
     {
-      "id": "f18f6113ad5b9165",
-      "title": "[11번가] 오리온 초코송이 50g + 초코송이 딸기,45g 각6개 (총 12개) (티멤 8,690원/무료)",
+      "id": "11759b085a8db517",
+      "title": "[롯데온] 스너글 건조기 드라이시트 40매입 x 2개 + 5매 랜덤향 증정 (9,500원/무료)",
       "source": "뽐뿌",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754681",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754681",
-      "purchase_url": "http://www.11st.co.kr/products/8684367826/share",
-      "purchase_domain": "11st.co.kr",
-      "shop": "11번가",
-      "category": "생필품",
-      "price_text": "8,690원",
-      "price_value": 8690,
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754767",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754767",
+      "purchase_url": "https://www.lotteon.com/m/product/bundle/LO2581341918",
+      "purchase_domain": "lotteon.com",
+      "shop": "롯데온",
+      "category": "IT·가전",
+      "price_text": "9,500원",
+      "price_value": 9500,
       "comments": 0,
       "likes": 0,
       "views": 0,
@@ -384,229 +363,170 @@
         "인기",
         "만원 이하"
       ],
-      "created_at": "2026-12-07T10:18:53.851556+00:00",
+      "created_at": "2026-12-07T23:58:05.226263+00:00",
       "score": 53
     },
     {
-      "id": "dd4953a394052e91",
-      "title": "[롯데온] 노르웨이 슈페리어 생연어 딥스킨 1kg (29,980원/무료)",
+      "id": "5f3fd3a32d26c512",
+      "title": "[네이버] 샤바스 데일리 거품폭탄 샤워타월 3P (2,760원/무료)",
       "source": "뽐뿌",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754526",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754526",
-      "purchase_url": "https://www.lotteon.com/p/product/LO2807004254?entryPoint=bo",
-      "purchase_domain": "lotteon.com",
-      "shop": "롯데온",
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754761",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754761",
+      "purchase_url": "https://bit.ly/3Vqsg4M",
+      "purchase_domain": "bit.ly",
+      "shop": "네이버",
       "category": "생필품",
-      "price_text": "29,980원",
-      "price_value": 29980,
+      "price_text": "2,760원",
+      "price_value": 2760,
       "comments": 0,
       "likes": 0,
       "views": 0,
       "flags": [
-        "인기"
+        "인기",
+        "만원 이하"
       ],
-      "created_at": "2026-12-07T10:18:53.850287+00:00",
-      "score": 49
+      "created_at": "2026-12-07T23:58:05.226834+00:00",
+      "score": 53
     },
     {
-      "id": "b7e262aab7084347",
-      "title": "[G마켓] 미쓰비시 유니 쿠루토가 다이브 샤프 펜슬 M5-5000 (삼카68,900원 / 무료)",
+      "id": "9f4f654b5f1103e1",
+      "title": "[11번가] 신고배 3kg 가정용 혼합과 (4-8과내외) (6,960원/무료)",
       "source": "뽐뿌",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754692",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754692",
-      "purchase_url": "https://item.gmarket.co.kr/Item?goodscode=4171181028",
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754749",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754749",
+      "purchase_url": "https://www.11st.co.kr/products/9697332294",
+      "purchase_domain": "11st.co.kr",
+      "shop": "11번가",
+      "category": "생필품",
+      "price_text": "6,960원",
+      "price_value": 6960,
+      "comments": 0,
+      "likes": 0,
+      "views": 0,
+      "flags": [
+        "인기",
+        "만원 이하"
+      ],
+      "created_at": "2026-12-07T23:58:05.227773+00:00",
+      "score": 53
+    },
+    {
+      "id": "f9bfecbbec3efcba",
+      "title": "[지마켓] 제주 월동무 세척무 10kg (7,560원/무배)",
+      "source": "뽐뿌",
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754752",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754752",
+      "purchase_url": "https://item.gmarket.co.kr/Item?goodscode=4920671633",
+      "purchase_domain": "item.gmarket.co.kr",
+      "shop": "지마켓",
+      "category": "생필품",
+      "price_text": "7,560원",
+      "price_value": 7560,
+      "comments": 0,
+      "likes": 0,
+      "views": 0,
+      "flags": [
+        "무료배송",
+        "만원 이하"
+      ],
+      "created_at": "2026-12-07T23:58:05.227503+00:00",
+      "score": 50
+    },
+    {
+      "id": "198bcb9278cd570d",
+      "title": "[옥션] 아스토니쉬 인덕션클리너 500ml+스크래퍼 (6,980원/1만이상무배)",
+      "source": "뽐뿌",
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754751",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754751",
+      "purchase_url": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=B623050770",
+      "purchase_domain": "itempage3.auction.co.kr",
+      "shop": "옥션",
+      "category": "생필품",
+      "price_text": "10,000원",
+      "price_value": 10000,
+      "comments": 0,
+      "likes": 0,
+      "views": 0,
+      "flags": [
+        "무료배송",
+        "만원 이하"
+      ],
+      "created_at": "2026-12-07T23:58:05.227598+00:00",
+      "score": 50
+    },
+    {
+      "id": "e94b8e4f8d23de3b",
+      "title": "[G마켓] 네파 남녀 하이로프트 플리스 자켓 (34,850원/무료)",
+      "source": "뽐뿌",
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754630",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754630",
+      "purchase_url": "https://item.gmarket.co.kr/Item?goodscode=4913968909",
       "purchase_domain": "item.gmarket.co.kr",
       "shop": "G마켓",
       "category": "생필품",
-      "price_text": "68,900원",
-      "price_value": 68900,
+      "price_text": "34,850원",
+      "price_value": 34850,
       "comments": 0,
       "likes": 0,
       "views": 0,
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:18:53.850554+00:00",
+      "created_at": "2026-12-07T23:58:05.226002+00:00",
       "score": 49
     },
     {
-      "id": "ba03dfdf05777e64",
-      "title": "[롯데온] 치즈 99.99% 스모크향 스트링 치즈 140g 5팩/10팩 골라담기 (11,950원~/무료)",
+      "id": "74b9c8ab40b57134",
+      "title": "[푸드폴리스] 새남해농협 흑마늘한돈제육볶음 200g 5팩 (22,310원/무료)",
       "source": "뽐뿌",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754690",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754690",
-      "purchase_url": "https://www.lotteon.com/p/product/LO2818410640?sitmNo=LO2818410640_2818410641&entryPoint=bo",
-      "purchase_domain": "lotteon.com",
-      "shop": "롯데온",
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754768",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754768",
+      "purchase_url": "https://foodpolismarket.com/product/detail.html?product_no=2615",
+      "purchase_domain": "foodpolismarket.com",
+      "shop": "푸드폴리스",
       "category": "생필품",
-      "price_text": "11,950원",
-      "price_value": 11950,
+      "price_text": "22,310원",
+      "price_value": 22310,
       "comments": 0,
       "likes": 0,
       "views": 0,
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:18:53.850745+00:00",
+      "created_at": "2026-12-07T23:58:05.226164+00:00",
       "score": 49
     },
     {
-      "id": "d186ef299d9381a7",
-      "title": "[지마켓] 팥붕어빵480*3개(14770원/무료)",
+      "id": "f2f2efd200b1bc99",
+      "title": "[G마켓] 양반 들기름김 총 40p (10,900원/무료)",
       "source": "뽐뿌",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754688",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754688",
-      "purchase_url": "https://link.gmarket.co.kr/tkXlTZQSz",
-      "purchase_domain": "link.gmarket.co.kr",
-      "shop": "지마켓",
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754766",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754766",
+      "purchase_url": "https://m.gmarket.co.kr/vi/product/1872449267",
+      "purchase_domain": "m.gmarket.co.kr",
+      "shop": "G마켓",
       "category": "생필품",
-      "price_text": "14,770원",
-      "price_value": 14770,
+      "price_text": "10,900원",
+      "price_value": 10900,
       "comments": 0,
       "likes": 0,
       "views": 0,
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:18:53.850931+00:00",
+      "created_at": "2026-12-07T23:58:05.226346+00:00",
       "score": 49
     },
     {
-      "id": "6ca0aef167121c63",
-      "title": "[무신사] 보스턴 스웨이드 슬라이드 클로그 (14,280원/무료)",
+      "id": "495c5ff78dc5d015",
+      "title": "[우체국쇼핑] 한돈 삼겹살1kg(14,800/무료)",
       "source": "뽐뿌",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754686",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754686",
-      "purchase_url": "https://www.musinsa.com/products/6035034",
-      "purchase_domain": "musinsa.com",
-      "shop": "무신사",
-      "category": "패션",
-      "price_text": "14,280원",
-      "price_value": 14280,
-      "comments": 0,
-      "likes": 0,
-      "views": 0,
-      "flags": [
-        "인기"
-      ],
-      "created_at": "2026-12-07T10:18:53.851114+00:00",
-      "score": 49
-    },
-    {
-      "id": "20f38599010995ad",
-      "title": "[카카오] 폴햄 여성 메리노 그래픽 풀오버 (13,520원/무료)",
-      "source": "뽐뿌",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754685",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754685",
-      "purchase_url": "https://st.kakaocdn.net/thumb/C375x375.fjpg/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fshoppingstore%2Fproduct%2F20261126172317_ccefdd6f256c4137831b6f30669a97a1.png",
-      "purchase_domain": "st.kakaocdn.net",
-      "shop": "카카오",
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754765",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754765",
+      "purchase_url": "https://mall.epost.go.kr/fo/goods/goodsDetailView.do?goodsCd=EA1075581&goodsDispTypeCd=&goodsDispTypeDtlCd=&pavlnDivCd=02&ctgryCd=103202301&searchTermCd=%EC%82%BC%EA%B2%B9%EC%82%B4#",
+      "purchase_domain": "mall.epost.go.kr",
+      "shop": "우체국쇼핑",
       "category": "생필품",
-      "price_text": "13,520원",
-      "price_value": 13520,
-      "comments": 0,
-      "likes": 0,
-      "views": 0,
-      "flags": [
-        "인기"
-      ],
-      "created_at": "2026-12-07T10:18:53.851197+00:00",
-      "score": 49
-    },
-    {
-      "id": "6812c7217b55cb55",
-      "title": "[무신사] 무신사스탠다드 14W 코듀로이 원 턱 와이드 밴딩 팬츠 (14,500원/무료)",
-      "source": "뽐뿌",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754684",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754684",
-      "purchase_url": "https://www.musinsa.com/products/4352417",
-      "purchase_domain": "musinsa.com",
-      "shop": "무신사",
-      "category": "패션",
-      "price_text": "14,500원",
-      "price_value": 14500,
-      "comments": 0,
-      "likes": 0,
-      "views": 0,
-      "flags": [
-        "인기"
-      ],
-      "created_at": "2026-12-07T10:18:53.851282+00:00",
-      "score": 49
-    },
-    {
-      "id": "5e7e99ee98b46a24",
-      "title": "[롯데온] 나이키 에어맥스 메트로 IW4935-001 (78,550원/무료)",
-      "source": "뽐뿌",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754683",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754683",
-      "purchase_url": "https://www.lotteon.com/product/LE1222687166",
-      "purchase_domain": "lotteon.com",
-      "shop": "롯데온",
-      "category": "생필품",
-      "price_text": "78,550원",
-      "price_value": 78550,
-      "comments": 0,
-      "likes": 0,
-      "views": 0,
-      "flags": [
-        "인기"
-      ],
-      "created_at": "2026-12-07T10:18:53.851368+00:00",
-      "score": 49
-    },
-    {
-      "id": "62cf581af4b69b69",
-      "title": "[톡딜] 극소수 순대국밥 6팩 외 7종 골라담기 (21,220원/무료)",
-      "source": "뽐뿌",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754679",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754679",
-      "purchase_url": "https://st.kakaocdn.net/thumb/C375x375.fjpg/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fshoppingstore%2Fproduct%2F20261120140247_2d55f37c5b294e639c044a90eaf45e22.jpg",
-      "purchase_domain": "st.kakaocdn.net",
-      "shop": "톡딜",
-      "category": "생필품",
-      "price_text": "21,220원",
-      "price_value": 21220,
-      "comments": 0,
-      "likes": 0,
-      "views": 0,
-      "flags": [
-        "인기"
-      ],
-      "created_at": "2026-12-07T10:18:53.851707+00:00",
-      "score": 49
-    },
-    {
-      "id": "6060285220b4b68a",
-      "title": "[롯데온] 오닉스 포크7 이북리더기 전자책 BOOX POKE7 2+32GB (204,900원/무료)",
-      "source": "뽐뿌",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754676",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754676",
-      "purchase_url": "https://www.lotteon.com/p/product/LO2824704357",
-      "purchase_domain": "lotteon.com",
-      "shop": "롯데온",
-      "category": "생필품",
-      "price_text": "204,900원",
-      "price_value": 204900,
-      "comments": 0,
-      "likes": 0,
-      "views": 0,
-      "flags": [
-        "인기"
-      ],
-      "created_at": "2026-12-07T10:18:53.851989+00:00",
-      "score": 49
-    },
-    {
-      "id": "e51208f0e31e0c9b",
-      "title": "[토스] 아이뮤즈 다용도 옷걸이 건조기 FMD-01, 화이트, 1개(19900/무료)",
-      "source": "뽐뿌",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754674",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754674",
-      "purchase_url": "https://toss.shopping/t/2647783765",
-      "purchase_domain": "toss.shopping",
-      "shop": "토스",
-      "category": "IT·가전",
       "price_text": "가격 확인",
       "price_value": 0,
       "comments": 0,
@@ -615,28 +535,217 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:18:53.852160+00:00",
+      "created_at": "2026-12-07T23:58:05.226440+00:00",
       "score": 49
     },
     {
-      "id": "ebcb0afa11928597",
-      "title": "알리특가) 오토 카플레이 AI 박스 무선 안드로이드($23), 레토 트렁크 정리함 L(12,221원)",
-      "source": "뽐뿌_해외",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu8&page=1&divpage=23&no=107871",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu8&page=1&divpage=23&no=107871",
-      "purchase_url": "https://ko.aliexpress.com/item/1005010207506181.html",
-      "purchase_domain": "ko.aliexpress.com",
-      "shop": "알리",
-      "category": "주방·수납",
-      "price_text": "12,221원",
-      "price_value": 12221,
+      "id": "b71d840f18413200",
+      "title": "[카카오] 한끼통살 단백질 더 빵빵 30팩 최대혜택 34,280원 (38,800원/무료)",
+      "source": "뽐뿌",
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754762",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754762",
+      "purchase_url": "https://st.kakaocdn.net/thumb/C375x375.fjpg/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fshoppingstore%2Fproduct%2F20261202185551_ad5753fd809d4b7bba6e358f6981013c.jpg",
+      "purchase_domain": "st.kakaocdn.net",
+      "shop": "카카오",
+      "category": "생필품",
+      "price_text": "34,280원",
+      "price_value": 34280,
       "comments": 0,
       "likes": 0,
       "views": 0,
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:19:50.834195+00:00",
+      "created_at": "2026-12-07T23:58:05.226749+00:00",
+      "score": 49
+    },
+    {
+      "id": "80bbdbb5becffcf0",
+      "title": "[카카오] 조선호텔 포기김치 8kg 최대혜택 56,014원 (64,900원/무료)",
+      "source": "뽐뿌",
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754760",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754760",
+      "purchase_url": "https://st.kakaocdn.net/thumb/C375x375.fjpg/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fshoppingstore%2Fproduct%2F20260605144453_2407a64919c048a29dbd3753544185d6.jpg",
+      "purchase_domain": "st.kakaocdn.net",
+      "shop": "카카오",
+      "category": "생필품",
+      "price_text": "56,014원",
+      "price_value": 56014,
+      "comments": 0,
+      "likes": 0,
+      "views": 0,
+      "flags": [
+        "인기"
+      ],
+      "created_at": "2026-12-07T23:58:05.226923+00:00",
+      "score": 49
+    },
+    {
+      "id": "e7822a99992edb65",
+      "title": "[카카오] 팸퍼스 기저귀 2박스 골라담기 신세계5천원 체험팩16매 (144,900원/무료)",
+      "source": "뽐뿌",
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754759",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754759",
+      "purchase_url": "https://st.kakaocdn.net/thumb/C375x375.fjpg/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fshoppingstore%2Fproduct%2F20261026162843_f5be1515238c452bbc4b89ad8a0990d8.jpg",
+      "purchase_domain": "st.kakaocdn.net",
+      "shop": "카카오",
+      "category": "육아",
+      "price_text": "144,900원",
+      "price_value": 144900,
+      "comments": 0,
+      "likes": 0,
+      "views": 0,
+      "flags": [
+        "인기"
+      ],
+      "created_at": "2026-12-07T23:58:05.227006+00:00",
+      "score": 49
+    },
+    {
+      "id": "4708ec494b3e799e",
+      "title": "[11번가] 26년쌀 GAP인증 남도으뜸 새청무 10kg(당일도정) 특등급 (원산지: 국내)(26,140/무료)",
+      "source": "뽐뿌",
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754756",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754756",
+      "purchase_url": "http://www.11st.co.kr/products/7404967969/share",
+      "purchase_domain": "11st.co.kr",
+      "shop": "11번가",
+      "category": "식품·간식",
+      "price_text": "가격 확인",
+      "price_value": 0,
+      "comments": 0,
+      "likes": 0,
+      "views": 0,
+      "flags": [
+        "인기"
+      ],
+      "created_at": "2026-12-07T23:58:05.227260+00:00",
+      "score": 49
+    },
+    {
+      "id": "e673a11fb11de606",
+      "title": "[11번가] 배스킨라빈스 쿼터 아이스크림 22%할인 (15,520원/무료)",
+      "source": "뽐뿌",
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754755",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754755",
+      "purchase_url": "https://m.11st.co.kr/products/ma/9799485130",
+      "purchase_domain": "m.11st.co.kr",
+      "shop": "11번가",
+      "category": "생필품",
+      "price_text": "15,520원",
+      "price_value": 15520,
+      "comments": 0,
+      "likes": 0,
+      "views": 0,
+      "flags": [
+        "인기"
+      ],
+      "created_at": "2026-12-07T23:58:05.227343+00:00",
+      "score": 49
+    },
+    {
+      "id": "b6910c25b978ca7a",
+      "title": "[옥션] 카누 캡슐커피 네스프레소 호환 40캡슐 + 카누 에스프레소 잔 (17,500원/무료)",
+      "source": "뽐뿌",
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754754",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754754",
+      "purchase_url": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=C954187451",
+      "purchase_domain": "itempage3.auction.co.kr",
+      "shop": "옥션",
+      "category": "식품·간식",
+      "price_text": "17,500원",
+      "price_value": 17500,
+      "comments": 0,
+      "likes": 0,
+      "views": 0,
+      "flags": [
+        "인기"
+      ],
+      "created_at": "2026-12-07T23:58:05.227423+00:00",
+      "score": 49
+    },
+    {
+      "id": "8dd1832a5a41400e",
+      "title": "[토스] 폰타나 파르마 콰트로치즈 크림, 430g, 3개 (11,080원/무료)",
+      "source": "뽐뿌",
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754750",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754750",
+      "purchase_url": "https://toss.shopping/_m/5pDsqSEv",
+      "purchase_domain": "toss.shopping",
+      "shop": "토스",
+      "category": "생필품",
+      "price_text": "11,080원",
+      "price_value": 11080,
+      "comments": 0,
+      "likes": 0,
+      "views": 0,
+      "flags": [
+        "인기"
+      ],
+      "created_at": "2026-12-07T23:58:05.227689+00:00",
+      "score": 49
+    },
+    {
+      "id": "6f09e44d5503212a",
+      "title": "[네이버] 수제 감자채전 1kg 20개입+칼국수 418g 증정 (10,400원/네멤무료)",
+      "source": "뽐뿌",
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754748",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754748",
+      "purchase_url": "https://brand.naver.com/mssfood/products/10639955758",
+      "purchase_domain": "brand.naver.com",
+      "shop": "네이버",
+      "category": "생필품",
+      "price_text": "10,400원",
+      "price_value": 10400,
+      "comments": 0,
+      "likes": 0,
+      "views": 0,
+      "flags": [
+        "인기"
+      ],
+      "created_at": "2026-12-07T23:58:05.227867+00:00",
+      "score": 49
+    },
+    {
+      "id": "4faaa2ed13c3c469",
+      "title": "보조배터리 특가) 벤션 CCC 45W 2만 ($18) 베이스어스 미니 45W 1만($22)",
+      "source": "뽐뿌_해외",
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu8&page=1&divpage=23&no=107933",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu8&page=1&divpage=23&no=107933",
+      "purchase_url": "https://ko.aliexpress.com/item/1005010216288046.html",
+      "purchase_domain": "ko.aliexpress.com",
+      "shop": "",
+      "category": "생필품",
+      "price_text": "20,000원",
+      "price_value": 20000,
+      "comments": 0,
+      "likes": 0,
+      "views": 0,
+      "flags": [
+        "인기"
+      ],
+      "created_at": "2026-12-07T23:58:56.524752+00:00",
+      "score": 49
+    },
+    {
+      "id": "9b05ec12839e250e",
+      "title": "[아마존] 보스 사운드링크 마이크로 스피커 2세대 (59달러/무료)",
+      "source": "뽐뿌_해외",
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=127000",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=127000",
+      "purchase_url": "https://www.amazon.com/dp/B0FDLD34V5?ie=UTF8&m=ATVPDKIKX0DER",
+      "purchase_domain": "amazon.com",
+      "shop": "아마존",
+      "category": "해외직구",
+      "price_text": "가격 확인",
+      "price_value": 0,
+      "comments": 0,
+      "likes": 0,
+      "views": 0,
+      "flags": [
+        "인기"
+      ],
+      "created_at": "2026-12-07T23:58:56.524977+00:00",
       "score": 49
     },
     {
@@ -645,8 +754,8 @@
       "source": "뽐뿌_해외",
       "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126989",
       "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126989",
-      "purchase_url": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
-      "purchase_domain": "w3.org",
+      "purchase_url": "https://bit.ly/3Vqsg4M",
+      "purchase_domain": "bit.ly",
       "shop": "Bundlehunt",
       "category": "생필품",
       "price_text": "가격 확인",
@@ -657,7 +766,7 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:19:50.835375+00:00",
+      "created_at": "2026-12-07T23:58:56.526086+00:00",
       "score": 49
     },
     {
@@ -678,7 +787,7 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:19:50.835716+00:00",
+      "created_at": "2026-12-07T23:58:56.526409+00:00",
       "score": 49
     },
     {
@@ -687,8 +796,8 @@
       "source": "뽐뿌_해외",
       "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126982",
       "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126982",
-      "purchase_url": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
-      "purchase_domain": "w3.org",
+      "purchase_url": "https://bit.ly/3Vqsg4M",
+      "purchase_domain": "bit.ly",
       "shop": "Bundlehunt",
       "category": "생필품",
       "price_text": "가격 확인",
@@ -699,49 +808,7 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:19:50.836067+00:00",
-      "score": 49
-    },
-    {
-      "id": "be84ea5e3520d4fc",
-      "title": "[타미 미국] 남성 케이블 니트 $34.99 외 최대 75% 할인 / $225 이상 추가 25% / 캐쉬백 4%",
-      "source": "뽐뿌_해외",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126981",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126981",
-      "purchase_url": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
-      "purchase_domain": "w3.org",
-      "shop": "타미 미국",
-      "category": "IT·가전",
-      "price_text": "가격 확인",
-      "price_value": 0,
-      "comments": 0,
-      "likes": 0,
-      "views": 0,
-      "flags": [
-        "인기"
-      ],
-      "created_at": "2026-12-07T10:19:50.836168+00:00",
-      "score": 49
-    },
-    {
-      "id": "06e5ff4f8f8765a8",
-      "title": "[Amazon] Tommy Hilfiger Black Friday Deal (49$ 이상 무료 직배)",
-      "source": "뽐뿌_해외",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126980",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126980",
-      "purchase_url": "https://www.amazon.com/stores/page/B7E69525-172B-452C-81E4-2104994DAF9F?ingress=2&lp_context_asin=B0DGWNGSYJ&lp_context_query=tommy%20hilfiger%20black%20friday&visitId=41d0c271-6487-4100-a453-b22ec7aa2c10&store_ref=bl_ast_dp_brandlogo_sto&ref_=ast_bln",
-      "purchase_domain": "amazon.com",
-      "shop": "Amazon",
-      "category": "생필품",
-      "price_text": "가격 확인",
-      "price_value": 0,
-      "comments": 0,
-      "likes": 0,
-      "views": 0,
-      "flags": [
-        "인기"
-      ],
-      "created_at": "2026-12-07T10:19:50.836261+00:00",
+      "created_at": "2026-12-07T23:58:56.526738+00:00",
       "score": 49
     },
     {
@@ -762,7 +829,7 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:20:45.820305+00:00",
+      "created_at": "2026-12-07T23:59:45.952739+00:00",
       "score": 49
     },
     {
@@ -783,7 +850,7 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:20:45.820421+00:00",
+      "created_at": "2026-12-07T23:59:45.952859+00:00",
       "score": 49
     },
     {
@@ -804,7 +871,7 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:20:45.820749+00:00",
+      "created_at": "2026-12-07T23:59:45.953189+00:00",
       "score": 49
     },
     {
@@ -825,7 +892,7 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:20:45.820878+00:00",
+      "created_at": "2026-12-07T23:59:45.953299+00:00",
       "score": 49
     },
     {
@@ -846,7 +913,7 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:20:45.820986+00:00",
+      "created_at": "2026-12-07T23:59:45.953422+00:00",
       "score": 49
     },
     {
@@ -867,7 +934,7 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:20:45.821191+00:00",
+      "created_at": "2026-12-07T23:59:45.953641+00:00",
       "score": 49
     },
     {
@@ -888,7 +955,7 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:20:45.821408+00:00",
+      "created_at": "2026-12-07T23:59:45.953856+00:00",
       "score": 49
     },
     {
@@ -909,7 +976,7 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:20:45.821522+00:00",
+      "created_at": "2026-12-07T23:59:45.953971+00:00",
       "score": 49
     },
     {
@@ -930,7 +997,7 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:20:45.821671+00:00",
+      "created_at": "2026-12-07T23:59:45.954121+00:00",
       "score": 49
     },
     {
@@ -951,7 +1018,7 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:20:45.821787+00:00",
+      "created_at": "2026-12-07T23:59:45.954229+00:00",
       "score": 49
     },
     {
@@ -972,7 +1039,7 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:20:45.822028+00:00",
+      "created_at": "2026-12-07T23:59:45.954454+00:00",
       "score": 49
     },
     {
@@ -993,7 +1060,7 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:20:45.822143+00:00",
+      "created_at": "2026-12-07T23:59:45.954577+00:00",
       "score": 49
     },
     {
@@ -1014,7 +1081,7 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:20:45.822802+00:00",
+      "created_at": "2026-12-07T23:59:45.955206+00:00",
       "score": 49
     },
     {
@@ -1035,7 +1102,7 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:20:45.822914+00:00",
+      "created_at": "2026-12-07T23:59:45.955309+00:00",
       "score": 49
     },
     {
@@ -1056,16 +1123,16 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:20:45.823021+00:00",
+      "created_at": "2026-12-07T23:59:45.955412+00:00",
       "score": 49
     },
     {
-      "id": "6d16898dcb1eb331",
-      "title": "영화포럼 > 시화 롯데시네마 상영시간표 롯데시네마 할인방법, 롯데시네마 시화점 상영시간표 영화관 예매 주차 리클라이너 확인",
+      "id": "9925dd4b3aa3aa39",
+      "title": "오픈마켓 핫딜",
       "source": "딜바다",
-      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=forum_movie&wr_id=104782",
-      "url": "https://www.dealbada.com/bbs/board.php?bo_table=forum_movie&wr_id=104782",
-      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=62dfa57c37aba48aabba732035075d57",
+      "source_url": "https://www.dealbada.com/bbs/board_hotdeal.php",
+      "url": "https://www.dealbada.com/bbs/board_hotdeal.php",
+      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=d1e4ea92f50b907184b73eae0754af1f",
       "purchase_domain": "nid.naver.com",
       "shop": "",
       "category": "생필품",
@@ -1077,28 +1144,7 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:21:38.054192+00:00",
-      "score": 49
-    },
-    {
-      "id": "3f83b0a6dde311dc",
-      "title": "영화포럼 > 킨텍스 메가박스 상영시간표 상영중 영화관람료 할인방법, 메가박스 킨텍스 상영작 예매 발권 취소방법 주차 리클라이너 확인",
-      "source": "딜바다",
-      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=forum_movie&wr_id=104348",
-      "url": "https://www.dealbada.com/bbs/board.php?bo_table=forum_movie&wr_id=104348",
-      "purchase_url": "https://nid.naver.com/oauth2.0/authorize?client_id=Lwj2yX91T75T3qxEfEjn&response_type=code&redirect_uri=http://www.dealbada.com&state=2930623d0f261ea8a02f9d47b0ee9e29",
-      "purchase_domain": "nid.naver.com",
-      "shop": "",
-      "category": "생필품",
-      "price_text": "가격 확인",
-      "price_value": 0,
-      "comments": 0,
-      "likes": 0,
-      "views": 0,
-      "flags": [
-        "인기"
-      ],
-      "created_at": "2026-12-07T10:21:38.054332+00:00",
+      "created_at": "2026-12-08T00:00:34.208734+00:00",
       "score": 49
     },
     {
@@ -1120,91 +1166,91 @@
         "인기",
         "만원 이하"
       ],
-      "created_at": "2026-12-07T10:20:45.823247+00:00",
+      "created_at": "2026-12-07T23:59:45.955647+00:00",
       "score": 47
     },
     {
-      "id": "cd5c774af07649cb",
-      "title": "[서울우유공식몰] 클릭유 1A등급 우유 950ml x 8개(21,600원/무배)",
+      "id": "013425d6f06616ef",
+      "title": "[CJ온스타일] 스웰데이 건조기시트 드라이 섬유유연제 160매 (18,340원/무배)",
       "source": "뽐뿌",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754693",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754693",
-      "purchase_url": "https://www.na100shop.com:433/m/goodsView.do?gidx=39597#",
-      "purchase_domain": "na100shop.com",
-      "shop": "서울우유공식몰",
-      "category": "식품·간식",
-      "price_text": "21,600원",
-      "price_value": 21600,
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754764",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754764",
+      "purchase_url": "https://bit.ly/3Vqsg4M",
+      "purchase_domain": "bit.ly",
+      "shop": "CJ온스타일",
+      "category": "IT·가전",
+      "price_text": "18,340원",
+      "price_value": 18340,
       "comments": 0,
       "likes": 0,
       "views": 0,
       "flags": [
         "무료배송"
       ],
-      "created_at": "2026-12-07T10:18:53.850442+00:00",
+      "created_at": "2026-12-07T23:58:05.226548+00:00",
       "score": 46
     },
     {
-      "id": "23709995a2b8cf92",
-      "title": "[남도장터] 설향800g특품 24~35과(19,320원/무배)",
+      "id": "433e3108009e6c1b",
+      "title": "[지마켓] 제주삼다수 500ml 40병 /생수전문배송 (유라벨/무라벨 랜덤출고) 15900원 무배",
       "source": "뽐뿌",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754689",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754689",
-      "purchase_url": "https://www.jnmall.kr/product/30106-45385",
-      "purchase_domain": "jnmall.kr",
-      "shop": "남도장터",
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754763",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754763",
+      "purchase_url": "https://link.gmarket.co.kr/0CjK2rxZx",
+      "purchase_domain": "link.gmarket.co.kr",
+      "shop": "지마켓",
       "category": "생필품",
-      "price_text": "19,320원",
-      "price_value": 19320,
+      "price_text": "15,900원",
+      "price_value": 15900,
       "comments": 0,
       "likes": 0,
       "views": 0,
       "flags": [
         "무료배송"
       ],
-      "created_at": "2026-12-07T10:18:53.850847+00:00",
+      "created_at": "2026-12-07T23:58:05.226650+00:00",
       "score": 46
     },
     {
-      "id": "d79ee42da73b00c8",
-      "title": "[29CM] 리복키즈 아우터/셋업 기간 세일 (34,230원~/무배)",
+      "id": "d6ca9868d891f85e",
+      "title": "[오늘의집] 신세계푸트 바질모짜 치아바타 샌드위치 9입 (19,134원/무배)",
       "source": "뽐뿌",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754677",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754677",
-      "purchase_url": "https://www.29cm.co.kr/brand-news/77577",
-      "purchase_domain": "29cm.co.kr",
-      "shop": "29CM",
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754758",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754758",
+      "purchase_url": "https://store.ohou.se/goods/3514734",
+      "purchase_domain": "store.ohou.se",
+      "shop": "오늘의집",
       "category": "생필품",
-      "price_text": "34,230원",
-      "price_value": 34230,
+      "price_text": "19,134원",
+      "price_value": 19134,
       "comments": 0,
       "likes": 0,
       "views": 0,
       "flags": [
         "무료배송"
       ],
-      "created_at": "2026-12-07T10:18:53.851897+00:00",
+      "created_at": "2026-12-07T23:58:05.227093+00:00",
       "score": 46
     },
     {
-      "id": "321796cd48bf7f2f",
-      "title": "[네이버] 유닉스 디오폴드 드라이기+40mm 배럴 (109,900원/무배)",
+      "id": "8048e07ab6803ca0",
+      "title": "[지마켓] 탈리다쿰 화이트 단델리온 쿠션 본품 2개+리필2개+손종원립밤(97,390원/무배)",
       "source": "뽐뿌",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754675",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754675",
-      "purchase_url": "https://shoppinglive.naver.com/livebridge/2076137",
-      "purchase_domain": "shoppinglive.naver.com",
-      "shop": "네이버",
+      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754757",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754757",
+      "purchase_url": "https://link.gmarket.co.kr/12u8QUsnIB",
+      "purchase_domain": "link.gmarket.co.kr",
+      "shop": "지마켓",
       "category": "생필품",
-      "price_text": "109,900원",
-      "price_value": 109900,
+      "price_text": "97,390원",
+      "price_value": 97390,
       "comments": 0,
       "likes": 0,
       "views": 0,
       "flags": [
         "무료배송"
       ],
-      "created_at": "2026-12-07T10:18:53.852072+00:00",
+      "created_at": "2026-12-07T23:58:05.227178+00:00",
       "score": 46
     },
     {
@@ -1225,7 +1271,7 @@
       "flags": [
         "무료배송"
       ],
-      "created_at": "2026-12-07T10:19:50.834477+00:00",
+      "created_at": "2026-12-07T23:58:56.525209+00:00",
       "score": 46
     },
     {
@@ -1234,8 +1280,8 @@
       "source": "뽐뿌_해외",
       "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126996",
       "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126996",
-      "purchase_url": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
-      "purchase_domain": "w3.org",
+      "purchase_url": "https://bit.ly/3Vqsg4M",
+      "purchase_domain": "bit.ly",
       "shop": "Amazon.jp",
       "category": "생필품",
       "price_text": "가격 확인",
@@ -1246,7 +1292,7 @@
       "flags": [
         "무료배송"
       ],
-      "created_at": "2026-12-07T10:19:50.834600+00:00",
+      "created_at": "2026-12-07T23:58:56.525336+00:00",
       "score": 46
     },
     {
@@ -1255,8 +1301,8 @@
       "source": "뽐뿌_해외",
       "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126995",
       "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126995",
-      "purchase_url": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
-      "purchase_domain": "w3.org",
+      "purchase_url": "https://bit.ly/3Vqsg4M",
+      "purchase_domain": "bit.ly",
       "shop": "Amazon.com",
       "category": "상품권·포인트",
       "price_text": "가격 확인",
@@ -1267,7 +1313,7 @@
       "flags": [
         "무료배송"
       ],
-      "created_at": "2026-12-07T10:19:50.834712+00:00",
+      "created_at": "2026-12-07T23:58:56.525447+00:00",
       "score": 46
     },
     {
@@ -1276,8 +1322,8 @@
       "source": "뽐뿌_해외",
       "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126994",
       "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126994",
-      "purchase_url": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
-      "purchase_domain": "w3.org",
+      "purchase_url": "https://bit.ly/3Vqsg4M",
+      "purchase_domain": "bit.ly",
       "shop": "Amazon.jp",
       "category": "IT·가전",
       "price_text": "가격 확인",
@@ -1288,7 +1334,7 @@
       "flags": [
         "무료배송"
       ],
-      "created_at": "2026-12-07T10:19:50.834842+00:00",
+      "created_at": "2026-12-07T23:58:56.525565+00:00",
       "score": 46
     },
     {
@@ -1297,8 +1343,8 @@
       "source": "뽐뿌_해외",
       "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126993",
       "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126993",
-      "purchase_url": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
-      "purchase_domain": "w3.org",
+      "purchase_url": "https://bit.ly/3Vqsg4M",
+      "purchase_domain": "bit.ly",
       "shop": "Amazon.com",
       "category": "상품권·포인트",
       "price_text": "가격 확인",
@@ -1309,7 +1355,7 @@
       "flags": [
         "무료배송"
       ],
-      "created_at": "2026-12-07T10:19:50.834953+00:00",
+      "created_at": "2026-12-07T23:58:56.525674+00:00",
       "score": 46
     },
     {
@@ -1318,8 +1364,8 @@
       "source": "뽐뿌_해외",
       "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126992",
       "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126992",
-      "purchase_url": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
-      "purchase_domain": "w3.org",
+      "purchase_url": "https://bit.ly/3Vqsg4M",
+      "purchase_domain": "bit.ly",
       "shop": "Amazon.com",
       "category": "상품권·포인트",
       "price_text": "가격 확인",
@@ -1330,7 +1376,7 @@
       "flags": [
         "무료배송"
       ],
-      "created_at": "2026-12-07T10:19:50.835061+00:00",
+      "created_at": "2026-12-07T23:58:56.525780+00:00",
       "score": 46
     },
     {
@@ -1339,8 +1385,8 @@
       "source": "뽐뿌_해외",
       "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126991",
       "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126991",
-      "purchase_url": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
-      "purchase_domain": "w3.org",
+      "purchase_url": "https://bit.ly/3Vqsg4M",
+      "purchase_domain": "bit.ly",
       "shop": "Amazon.com",
       "category": "생필품",
       "price_text": "가격 확인",
@@ -1351,7 +1397,7 @@
       "flags": [
         "무료배송"
       ],
-      "created_at": "2026-12-07T10:19:50.835168+00:00",
+      "created_at": "2026-12-07T23:58:56.525881+00:00",
       "score": 46
     },
     {
@@ -1360,8 +1406,8 @@
       "source": "뽐뿌_해외",
       "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126990",
       "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126990",
-      "purchase_url": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
-      "purchase_domain": "w3.org",
+      "purchase_url": "https://bit.ly/3Vqsg4M",
+      "purchase_domain": "bit.ly",
       "shop": "Amazon.com",
       "category": "상품권·포인트",
       "price_text": "가격 확인",
@@ -1372,7 +1418,7 @@
       "flags": [
         "무료배송"
       ],
-      "created_at": "2026-12-07T10:19:50.835276+00:00",
+      "created_at": "2026-12-07T23:58:56.525990+00:00",
       "score": 46
     },
     {
@@ -1393,7 +1439,7 @@
       "flags": [
         "무료배송"
       ],
-      "created_at": "2026-12-07T10:19:50.835518+00:00",
+      "created_at": "2026-12-07T23:58:56.526216+00:00",
       "score": 46
     },
     {
@@ -1414,7 +1460,7 @@
       "flags": [
         "무료배송"
       ],
-      "created_at": "2026-12-07T10:19:50.835626+00:00",
+      "created_at": "2026-12-07T23:58:56.526320+00:00",
       "score": 46
     },
     {
@@ -1423,8 +1469,8 @@
       "source": "뽐뿌_해외",
       "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126984",
       "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126984",
-      "purchase_url": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
-      "purchase_domain": "w3.org",
+      "purchase_url": "https://bit.ly/3Vqsg4M",
+      "purchase_domain": "bit.ly",
       "shop": "Amazon.jp",
       "category": "생필품",
       "price_text": "가격 확인",
@@ -1435,7 +1481,7 @@
       "flags": [
         "무료배송"
       ],
-      "created_at": "2026-12-07T10:19:50.835848+00:00",
+      "created_at": "2026-12-07T23:58:56.526519+00:00",
       "score": 46
     },
     {
@@ -1444,8 +1490,8 @@
       "source": "뽐뿌_해외",
       "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126983",
       "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu4&page=1&divpage=23&no=126983",
-      "purchase_url": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
-      "purchase_domain": "w3.org",
+      "purchase_url": "https://bit.ly/3Vqsg4M",
+      "purchase_domain": "bit.ly",
       "shop": "Lenovo.com",
       "category": "생필품",
       "price_text": "가격 확인",
@@ -1456,7 +1502,7 @@
       "flags": [
         "무료배송"
       ],
-      "created_at": "2026-12-07T10:19:50.835968+00:00",
+      "created_at": "2026-12-07T23:58:56.526644+00:00",
       "score": 46
     },
     {
@@ -1477,7 +1523,7 @@
       "flags": [
         "만원 이하"
       ],
-      "created_at": "2026-12-07T10:20:45.822486+00:00",
+      "created_at": "2026-12-07T23:59:45.954912+00:00",
       "score": 45
     },
     {
@@ -1498,7 +1544,7 @@
       "flags": [
         "만원 이하"
       ],
-      "created_at": "2026-12-07T10:20:45.822589+00:00",
+      "created_at": "2026-12-07T23:59:45.955011+00:00",
       "score": 45
     },
     {
@@ -1519,7 +1565,7 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:20:45.823344+00:00",
+      "created_at": "2026-12-07T23:59:45.955743+00:00",
       "score": 43
     },
     {
@@ -1540,92 +1586,8 @@
       "flags": [
         "인기"
       ],
-      "created_at": "2026-12-07T10:20:45.823458+00:00",
+      "created_at": "2026-12-07T23:59:45.955853+00:00",
       "score": 43
-    },
-    {
-      "id": "9925dd4b3aa3aa39",
-      "title": "오픈마켓 핫딜",
-      "source": "딜바다",
-      "source_url": "https://www.dealbada.com/bbs/board_hotdeal.php",
-      "url": "https://www.dealbada.com/bbs/board_hotdeal.php",
-      "purchase_url": "",
-      "purchase_domain": "",
-      "shop": "",
-      "category": "생필품",
-      "price_text": "가격 확인",
-      "price_value": 0,
-      "comments": 0,
-      "likes": 0,
-      "views": 0,
-      "flags": [
-        "인기"
-      ],
-      "created_at": "2026-12-07T10:21:38.053228+00:00",
-      "score": 43
-    },
-    {
-      "id": "d07740ee0e4b37df",
-      "title": "[네이버] 아틀레티코 마드리드 홈 키즈 유니폼 상하의 패키지 (119,000원/5,000원)",
-      "source": "뽐뿌",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754691",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754691",
-      "purchase_url": "https://view.shoppinglive.naver.com/lives/2123426",
-      "purchase_domain": "view.shoppinglive.naver.com",
-      "shop": "네이버",
-      "category": "생필품",
-      "price_text": "119,000원",
-      "price_value": 119000,
-      "comments": 0,
-      "likes": 0,
-      "views": 0,
-      "flags": [
-        "신규"
-      ],
-      "created_at": "2026-12-07T10:18:53.850648+00:00",
-      "score": 41
-    },
-    {
-      "id": "f2e3f3b8d267ceef",
-      "title": "[지마켓] CGV 콤보(팝콘 라지 + 음료 미디엄2잔)(8500/0)",
-      "source": "뽐뿌",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754680",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754680",
-      "purchase_url": "https://link.gmarket.co.kr/kdDtooPBy",
-      "purchase_domain": "link.gmarket.co.kr",
-      "shop": "지마켓",
-      "category": "식품·간식",
-      "price_text": "가격 확인",
-      "price_value": 0,
-      "comments": 0,
-      "likes": 0,
-      "views": 0,
-      "flags": [
-        "신규"
-      ],
-      "created_at": "2026-12-07T10:18:53.851626+00:00",
-      "score": 41
-    },
-    {
-      "id": "19fdaca232c47f1f",
-      "title": "[자사몰] 아메리칸솔루션 그랜드마스터 카사벤토 고양이모래 (29,700원/3,500원)",
-      "source": "뽐뿌",
-      "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754678",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&no=754678",
-      "purchase_url": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
-      "purchase_domain": "w3.org",
-      "shop": "자사몰",
-      "category": "반려동물",
-      "price_text": "29,700원",
-      "price_value": 29700,
-      "comments": 0,
-      "likes": 0,
-      "views": 0,
-      "flags": [
-        "신규"
-      ],
-      "created_at": "2026-12-07T10:18:53.851809+00:00",
-      "score": 41
     },
     {
       "id": "40ea6661b8f76ba8",
@@ -1645,7 +1607,7 @@
       "flags": [
         "신규"
       ],
-      "created_at": "2026-12-07T10:19:50.834368+00:00",
+      "created_at": "2026-12-07T23:58:56.525107+00:00",
       "score": 41
     },
     {
@@ -1666,7 +1628,7 @@
       "flags": [
         "신규"
       ],
-      "created_at": "2026-12-07T10:20:45.820158+00:00",
+      "created_at": "2026-12-07T23:59:45.952577+00:00",
       "score": 41
     },
     {
@@ -1687,7 +1649,7 @@
       "flags": [
         "신규"
       ],
-      "created_at": "2026-12-07T10:20:45.820537+00:00",
+      "created_at": "2026-12-07T23:59:45.952977+00:00",
       "score": 41
     },
     {
@@ -1708,7 +1670,7 @@
       "flags": [
         "신규"
       ],
-      "created_at": "2026-12-07T10:20:45.820643+00:00",
+      "created_at": "2026-12-07T23:59:45.953082+00:00",
       "score": 41
     },
     {
@@ -1729,7 +1691,7 @@
       "flags": [
         "신규"
       ],
-      "created_at": "2026-12-07T10:20:45.821083+00:00",
+      "created_at": "2026-12-07T23:59:45.953519+00:00",
       "score": 41
     },
     {
@@ -1750,7 +1712,7 @@
       "flags": [
         "신규"
       ],
-      "created_at": "2026-12-07T10:20:45.821302+00:00",
+      "created_at": "2026-12-07T23:59:45.953748+00:00",
       "score": 41
     },
     {
@@ -1771,7 +1733,7 @@
       "flags": [
         "신규"
       ],
-      "created_at": "2026-12-07T10:20:45.821908+00:00",
+      "created_at": "2026-12-07T23:59:45.954345+00:00",
       "score": 41
     },
     {
@@ -1792,7 +1754,7 @@
       "flags": [
         "신규"
       ],
-      "created_at": "2026-12-07T10:20:45.822364+00:00",
+      "created_at": "2026-12-07T23:59:45.954794+00:00",
       "score": 41
     },
     {
@@ -1813,7 +1775,7 @@
       "flags": [
         "무료배송"
       ],
-      "created_at": "2026-12-07T10:20:45.823144+00:00",
+      "created_at": "2026-12-07T23:59:45.955530+00:00",
       "score": 40
     }
   ]
