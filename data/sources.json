@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-21T01:58:15.901707+00:00",
+  "generated_at": "2026-12-21T08:35:34.059377+00:00",
   "sources": [
     {
       "name": "루리웹",
       "url": "https://bbs.ruliweb.com/market/board/1020",
       "status": "ok",
       "count": 35,
-      "purchase_count": 12,
+      "purchase_count": 25,
       "message": "수집 완료",
-      "checked_at": "2026-12-21T01:52:51.743389+00:00"
+      "checked_at": "2026-12-21T08:30:26.503747+00:00"
     },
     {
       "name": "뽐뿌",
       "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=ppomppu",
       "status": "ok",
-      "count": 25,
+      "count": 26,
       "purchase_count": 25,
       "message": "수집 완료",
-      "checked_at": "2026-12-21T01:53:57.712691+00:00"
+      "checked_at": "2026-12-21T08:31:30.534923+00:00"
     },
     {
       "name": "뽐뿌_해외",
       "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=ppomppu4",
       "status": "ok",
-      "count": 20,
-      "purchase_count": 20,
+      "count": 19,
+      "purchase_count": 19,
       "message": "수집 완료",
-      "checked_at": "2026-12-21T01:54:54.543936+00:00"
+      "checked_at": "2026-12-21T08:32:19.738646+00:00"
     },
     {
       "name": "퀘이사존",
@@ -35,7 +35,7 @@
       "count": 0,
       "purchase_count": 0,
       "message": "HTTPError: 403 Client Error: Forbidden for url: https://quasarzone.com/bbs/qb_saleinfo",
-      "checked_at": "2026-12-21T01:54:56.186884+00:00"
+      "checked_at": "2026-12-21T08:32:20.982521+00:00"
     },
     {
       "name": "에펨코리아",
@@ -44,7 +44,7 @@
       "count": 0,
       "purchase_count": 0,
       "message": "HTTPError: 430 Client Error: Unknown for url: https://www.fmkorea.com/hotdeal",
-      "checked_at": "2026-12-21T01:54:57.897822+00:00"
+      "checked_at": "2026-12-21T08:32:22.723940+00:00"
     },
     {
       "name": "클리앙_알뜰구매",
@@ -53,16 +53,16 @@
       "count": 26,
       "purchase_count": 25,
       "message": "수집 완료",
-      "checked_at": "2026-12-21T01:55:49.076805+00:00"
+      "checked_at": "2026-12-21T08:33:13.615194+00:00"
     },
     {
       "name": "딜바다",
       "url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic",
       "status": "ok",
-      "count": 21,
+      "count": 20,
       "purchase_count": 19,
       "message": "수집 완료",
-      "checked_at": "2026-12-21T01:58:14.625313+00:00"
+      "checked_at": "2026-12-21T08:35:32.610414+00:00"
     },
     {
       "name": "맘스홀릭",
@@ -71,7 +71,7 @@
       "count": 0,
       "purchase_count": 0,
       "message": "기본 비활성화",
-      "checked_at": "2026-12-21T01:58:15.900531+00:00"
+      "checked_at": "2026-12-21T08:35:34.058422+00:00"
     }
   ]
 }
