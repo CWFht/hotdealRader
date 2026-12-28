@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:59:26.160833+00:00",
+  "generated_at": "2026-12-28T21:25:22.402971+00:00",
   "sources": [
     {
       "name": "루리웹",
@@ -8,25 +8,25 @@
       "count": 0,
       "purchase_count": 0,
       "message": "ConnectTimeout: HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /market/board/1020 (Caused by ConnectTimeoutError(<HTTPSConnecti",
-      "checked_at": "2026-12-28T10:55:51.157967+00:00"
+      "checked_at": "2026-12-28T21:23:19.375628+00:00"
     },
     {
       "name": "뽐뿌",
       "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=ppomppu",
-      "status": "ok",
-      "count": 24,
-      "purchase_count": 24,
-      "message": "수집 완료",
-      "checked_at": "2026-12-28T10:56:49.584206+00:00"
+      "status": "empty",
+      "count": 0,
+      "purchase_count": 0,
+      "message": "후보 없음 또는 사이트 구조 변경",
+      "checked_at": "2026-12-28T21:23:21.836353+00:00"
     },
     {
       "name": "뽐뿌_해외",
       "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=ppomppu4",
-      "status": "ok",
-      "count": 20,
-      "purchase_count": 20,
-      "message": "수집 완료",
-      "checked_at": "2026-12-28T10:57:39.523921+00:00"
+      "status": "empty",
+      "count": 0,
+      "purchase_count": 0,
+      "message": "후보 없음 또는 사이트 구조 변경",
+      "checked_at": "2026-12-28T21:23:24.462700+00:00"
     },
     {
       "name": "퀘이사존",
@@ -35,7 +35,7 @@
       "count": 0,
       "purchase_count": 0,
       "message": "HTTPError: 403 Client Error: Forbidden for url: https://quasarzone.com/bbs/qb_saleinfo",
-      "checked_at": "2026-12-28T10:57:40.859914+00:00"
+      "checked_at": "2026-12-28T21:23:26.068220+00:00"
     },
     {
       "name": "에펨코리아",
@@ -44,7 +44,7 @@
       "count": 0,
       "purchase_count": 0,
       "message": "HTTPError: 430 Client Error: Unknown for url: https://www.fmkorea.com/hotdeal",
-      "checked_at": "2026-12-28T10:57:42.707683+00:00"
+      "checked_at": "2026-12-28T21:23:27.465267+00:00"
     },
     {
       "name": "클리앙_알뜰구매",
@@ -53,7 +53,7 @@
       "count": 30,
       "purchase_count": 25,
       "message": "수집 완료",
-      "checked_at": "2026-12-28T10:58:31.642041+00:00"
+      "checked_at": "2026-12-28T21:24:18.478945+00:00"
     },
     {
       "name": "딜바다",
@@ -62,7 +62,7 @@
       "count": 20,
       "purchase_count": 20,
       "message": "수집 완료",
-      "checked_at": "2026-12-28T10:59:24.975811+00:00"
+      "checked_at": "2026-12-28T21:25:20.955448+00:00"
     },
     {
       "name": "맘스홀릭",
@@ -71,7 +71,7 @@
       "count": 0,
       "purchase_count": 0,
       "message": "기본 비활성화",
-      "checked_at": "2026-12-28T10:59:26.159814+00:00"
+      "checked_at": "2026-12-28T21:25:22.402423+00:00"
     }
   ]
 }
